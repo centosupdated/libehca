@@ -1,6 +1,6 @@
 Name: libehca
 Version: 1.2.2
-Release: 5%{?dist}
+Release: 6%{?dist}
 Summary: IBM InfiniBand HCA Userspace Driver
 Group: System Environment/Libraries
 License: GPLv2 or BSD
@@ -51,6 +51,10 @@ rm -rf $RPM_BUILD_ROOT
 %{_libdir}/*.a
 
 %changelog
+* Tue Dec 23 2014 Doug Ledford <dledford@redhat.com> - 1.2.2-6
+- Add requires on rdma
+- Related: bz1164618
+
 * Mon Mar 03 2014 Doug Ledford <dledford@redhat.com> - 1.2.2-5
 - Bump and rebuild against latest libibverbs
 - Related: bz1062281
